@@ -1,6 +1,6 @@
 import chromadb
 
-client = chromadb.Client()
+client = chromadb.PersistentClient(path="./chroma_store")
 
 def create_collection(name="resume"):
     collection = client.get_or_create_collection(name=name)
